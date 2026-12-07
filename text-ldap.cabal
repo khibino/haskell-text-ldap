@@ -36,7 +36,7 @@ library
                        , containers
                        , transformers
                        , attoparsec
-                       , memory
+                       , ram
   if impl(ghc < 8)
     build-depends:       semigroups
 
